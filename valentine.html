@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day</title>
+    <style>
+        body {
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA_gizB68r2feLyVkVSXKYd-sVxM9TpcXaUA&s');
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+            text-align: center;
+        }
+        button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 20px;
+            font-size: 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <button id="valentineBtn">Happy Valentine's Day</button>
+        <p id="message" style="display:none;">
+            It has been a year since I've known you, and though fate has only allowed us to meet twice, there hasn't been a single day when you haven't crossed my mind. You've lived quietly in my dreams, found a place in my prayers, and lingered in the smallest moments of my life. I never truly believed in Valentine's week, but it became the reason to tell you what I feel, not because of the day itself, but because I needed a moment to tell you how deeply you matter to me… even if I may not hold the same place in your heart. Happy Valentine's Day.
+        </p>
+        <script>
+            const button = document.getElementById('valentineBtn');
+            const message = document.getElementById('message');
+
+            button.addEventListener('click', () => {
+                message.style.display = 'block';
+                // Here you can trigger confetti, hearts, kisses and flowers animations
+                alert('Animation triggered!');
+            });
+        </script>
+    </div>
+</body>
+</html>
